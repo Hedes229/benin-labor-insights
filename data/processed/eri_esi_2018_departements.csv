@@ -1,0 +1,13 @@
+department,year,unemployment_bit_pct,underemployment_plus_unemployment_pct,labor_underutilization_pct,source
+Alibori,2018,0.8,7.3,14.7,INSAE ERI-ESI 2018
+Atacora,2018,0.9,7.2,11.9,INSAE ERI-ESI 2018
+Atlantique,2018,1.8,7.9,15.6,INSAE ERI-ESI 2018
+Borgou,2018,1.3,6.7,16.2,INSAE ERI-ESI 2018
+Collines,2018,1.6,10.5,13.9,INSAE ERI-ESI 2018
+Couffo,2018,5.8,15.7,25.3,INSAE ERI-ESI 2018
+Donga,2018,3.1,13.5,21.1,INSAE ERI-ESI 2018
+Littoral,2018,4.6,13.8,19.2,INSAE ERI-ESI 2018
+Mono,2018,3.7,13.2,25.1,INSAE ERI-ESI 2018
+Ouémé,2018,2.7,16.4,23.2,INSAE ERI-ESI 2018
+Plateau,2018,0.5,11.2,16.3,INSAE ERI-ESI 2018
+Zou,2018,1.0,7.1,11.1,INSAE ERI-ESI 2018
